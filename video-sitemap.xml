@@ -272,4 +272,21 @@
     <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-which-decisions-should-stay-human-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-which-decisions-should-stay-human-4.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://chasearenella.com/videos/wip-limits/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://chasearenella.com/videos/wip-limits/chase-arenella-wip-limits.jpg</video:thumbnail_loc>
+      <video:title>Work-in-Progress Limits: Finish Before You Start | Chase Arenella</video:title>
+      <video:description>Learn what a work-in-progress limit is and why capping open work helps teams finish faster. See how to set a first limit, adjust it, and avoid the most common mistakes.</video:description>
+      <video:content_loc>https://chasearenella.com/videos/wip-limits/chase-arenella-wip-limits.mp4</video:content_loc>
+      <video:duration>65</video:duration>
+      <video:publication_date>2026-11-30T20:03:30.737Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://chasearenella.com/about/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-wip-limits-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-wip-limits-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-wip-limits-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-wip-limits-4.jpg</image:loc></image:image>
+  </url>
 </urlset>

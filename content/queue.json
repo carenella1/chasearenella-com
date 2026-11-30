@@ -3,7 +3,7 @@
   { "id": "blameless-retrospectives", "type": "concept", "angle": "Blameless retrospectives: how to review what went wrong without assigning blame, and the structure that keeps them honest", "used": "2026-11-02T16:53:33.566Z" },
   { "id": "reversible-vs-irreversible-decisions", "type": "concept", "angle": "One-way and two-way door decisions: sorting choices by reversibility to decide how much process each deserves", "used": "2026-11-16T16:50:02.459Z" },
   { "id": "ai-prompt-framing-for-leaders", "type": "question", "angle": "How should leaders frame questions to AI tools to get useful answers instead of generic ones?", "used": "2026-11-23T19:02:32.601Z" },
-  { "id": "wip-limits", "type": "concept", "angle": "Work-in-progress limits: what they are, why they speed teams up, and how to set the first one" },
+  { "id": "wip-limits", "type": "concept", "angle": "Work-in-progress limits: what they are, why they speed teams up, and how to set the first one", "used": "2026-11-30T20:00:37.419Z" },
   { "id": "second-order-thinking", "type": "concept", "angle": "Second-order thinking: asking and then what? before making a decision, with team-level examples" },
   { "id": "how-to-run-a-weekly-review", "type": "question", "angle": "How do you run a fifteen-minute weekly team review that actually changes decisions?" },
   { "id": "callouts-team-communication", "type": "concept", "angle": "Callouts: the competitive-gaming habit of short, specific, actionable communication, applied to meetings and incidents" },

@@ -1,0 +1,84 @@
+{
+  "slug": "wip-limits",
+  "type": "concept",
+  "title": "Work-in-Progress Limits",
+  "seoTitle": "Work-in-Progress Limits: How to Set Your First One | Chase Arenella",
+  "description": "A work-in-progress limit caps how much work a team has open at once. Learn why it speeds delivery and how to set your first limit this week.",
+  "answer": "A <strong>work-in-progress (WIP) limit</strong> is a fixed cap on how many items a team can have in progress at once. It speeds teams up by forcing them to finish work before starting more.",
+  "sections": [
+    {
+      "heading": "What a WIP limit is",
+      "paragraphs": [
+        "A WIP limit is a number. It sets the most items allowed in a stage of work, such as doing or in review. When the stage is full, nobody pulls in new work. They help finish something first.",
+        "The limit applies to work in motion, not to the backlog. An item counts from the moment someone starts it until it is done and delivered."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-wip-limits-1.jpg",
+        "alt": "Close-up of a narrow wooden mail rack with three slots, two holding thick folders and one empty, above a tall stacked tray of untouched envelopes. Illustration for \"What a WIP limit is\", from \"Work-in-Progress Limits\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "Why limits make teams faster",
+      "paragraphs": [
+        "Starting is cheap. Finishing is where the value shows up. A team with fifteen open items has fifteen things waiting on someone, and each one ages while attention moves elsewhere.",
+        "Two effects drive the speed. First, switching between tasks costs time spent reloading context. Second, <strong>Little's Law</strong> says average cycle time equals work in progress divided by throughput. If throughput holds steady, fewer open items means each one finishes sooner. A full stage also makes a stuck item visible, so blockers get attention early."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-wip-limits-2.jpg",
+        "alt": "Overhead shot of a kitchen counter with one finished plated meal beside rows of half-chopped vegetables, open jars and cooling pans left waiting on the stove. Illustration for \"Why limits make teams faster\", from \"Work-in-Progress Limits\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "How to set the first limit",
+      "paragraphs": [
+        "Do not build a model first. Pick a number you can defend and adjust it later. A reasonable start is the size of the team, or one below it. Apply it to one stage, usually the one where items pile up.",
+        "Use these steps to set it:"
+      ],
+      "list": {
+        "type": "ol",
+        "items": [
+          "Count how many items are in progress right now and write the number down.",
+          "Set the limit just below that count, near the team size.",
+          "Put the number on the board where everyone can see it.",
+          "When the stage is full, finish or unblock an item before pulling a new one.",
+          "Review after two weeks. Lower the limit if items still wait. Raise it if people sit idle."
+        ]
+      },
+      "image": {
+        "file": "assets/images/sections/chase-arenella-wip-limits-3.jpg",
+        "alt": "Low-angle shot of a corkboard column holding four blank index cards pinned in a tidy row, with a fifth card resting unpinned on the ledge below. Illustration for \"How to set the first limit\", from \"Work-in-Progress Limits\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "Common mistakes",
+      "paragraphs": [
+        "The most common failure is treating the limit as a suggestion. If the cap is broken whenever something urgent arrives, it measures nothing. Decide in advance what counts as a real exception, and keep exceptions rare.",
+        "Another is hiding work. Items kept off the board avoid the limit and defeat it. Also, a person with nothing to pull is not a problem. They should help finish a stuck item, not start a new one."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-wip-limits-4.jpg",
+        "alt": "A desk drawer pulled half open beneath a tidy whiteboard, stuffed with crumpled blank sticky notes tucked out of sight, late afternoon light falling across the carpet. Illustration for \"Common mistakes\", from \"Work-in-Progress Limits\", a field guide by Chase Arenella."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a good WIP limit for a small team?",
+      "a": "Start near the team size, or one below it. Then adjust after two weeks based on where items wait."
+    },
+    {
+      "q": "Do WIP limits leave people idle?",
+      "a": "Not if the team swarms. Free people help unblock or finish existing items instead of starting new ones."
+    }
+  ],
+  "related": [
+    "constraints-as-strategy",
+    "feedback-latency",
+    "decision-loops"
+  ],
+  "further": {
+    "href": "https://carenella1.github.io/articles/15-constraints-are-strategy-why-fewer-options.html",
+    "label": "Constraints Are Strategy: Why Fewer Options Beat Total Flexibility (essay)"
+  },
+  "published": "2026-11-30"
+}
