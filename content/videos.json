@@ -587,5 +587,42 @@
     ],
     "durationSeconds": 71,
     "uploadDate": "2026-11-25T05:03:16.652Z"
+  },
+  {
+    "slug": "wip-limits",
+    "title": "Work-in-Progress Limits: Finish Before You Start",
+    "description": "Learn what a work-in-progress limit is and why capping open work helps teams finish faster. See how to set a first limit, adjust it, and avoid the most common mistakes.",
+    "transcript": "A work-in-progress limit is a fixed cap on how many items a team can have in progress at once. It speeds teams up by forcing them to finish before starting more. The limit applies to a stage of work, like doing or review. When that stage is full, nobody pulls in anything new. Starting is cheap. Finishing is where the value shows up. Every open item ages while attention moves elsewhere, and switching between tasks costs time reloading context. Little's Law says average cycle time equals work in progress divided by throughput. Hold throughput steady, and fewer open items means each one finishes sooner. A full stage also makes stuck work visible, so blockers get attention early. To set your first limit, skip the model. Count what's in progress now, then set the limit just below that, near team size. Put the number on the board. Review after two weeks, lowering it if items still wait, raising it if people sit idle. Treat the limit as real. Keep exceptions rare, and keep all work on the board. More from Chase Arenella at chase arenella dot com.",
+    "captions": [
+      "A fixed cap on work in progress",
+      "Stage full? Finish before pulling more",
+      "Switching tasks costs context",
+      "Fewer open items, faster cycle time",
+      "Start just below current count",
+      "Review after two weeks",
+      "Keep exceptions rare, work visible"
+    ],
+    "file": "videos/wip-limits/chase-arenella-wip-limits.mp4",
+    "thumbnail": "videos/wip-limits/chase-arenella-wip-limits.jpg",
+    "scenes": [
+      {
+        "file": "assets/images/generated/chase-arenella-wip-limits-1.jpg",
+        "alt": "A wall-mounted task board with colored sticky notes grouped into columns, a marker resting on the ledge, in a bright open office. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-wip-limits-2.jpg",
+        "alt": "A cluttered desk with many open folders, scattered loose papers, and several half-finished mugs of coffee under warm lamp light. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-wip-limits-3.jpg",
+        "alt": "A clean whiteboard in a quiet meeting room with a few neat magnetic cards in a row and an empty chair beside it. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-wip-limits-4.jpg",
+        "alt": "A tidy workspace at dusk with a single closed folder, a calendar page, and a small potted plant by a window. From a Chase Arenella field guide video."
+      }
+    ],
+    "durationSeconds": 65,
+    "uploadDate": "2026-11-30T20:03:30.737Z"
   }
 ]
