@@ -171,6 +171,23 @@
     <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-reversible-vs-irreversible-decisions-4.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://chasearenella.com/videos/second-order-thinking/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://chasearenella.com/videos/second-order-thinking/chase-arenella-second-order-thinking.jpg</video:thumbnail_loc>
+      <video:title>Second-Order Thinking: Ask &quot;And Then What?&quot; | Chase Arenella</video:title>
+      <video:description>Learn how second-order thinking traces a decision past its first result to the effects that follow. See a simple five-minute check and when to use it.</video:description>
+      <video:content_loc>https://chasearenella.com/videos/second-order-thinking/chase-arenella-second-order-thinking.mp4</video:content_loc>
+      <video:duration>66</video:duration>
+      <video:publication_date>2026-12-07T20:40:35.358Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://chasearenella.com/about/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-second-order-thinking-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-second-order-thinking-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-second-order-thinking-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-second-order-thinking-4.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://chasearenella.com/videos/signal-vs-noise/</loc>
     <video:video>
       <video:thumbnail_loc>https://chasearenella.com/videos/signal-vs-noise/chase-arenella-signal-vs-noise.jpg</video:thumbnail_loc>

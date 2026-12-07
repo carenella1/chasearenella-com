@@ -368,6 +368,43 @@
     "uploadDate": "2026-11-25T05:07:18.804Z"
   },
   {
+    "slug": "second-order-thinking",
+    "title": "Second-Order Thinking: Ask \"And Then What?\"",
+    "description": "Learn how second-order thinking traces a decision past its first result to the effects that follow. See a simple five-minute check and when to use it.",
+    "transcript": "Second-order thinking means asking \"and then what?\" before you decide, tracing a choice past its first result to the effects that follow. First-order thinking stops at the immediate result. Second-order thinking follows the chain two or three steps further. Pressure makes teams skip this. A deadline slips, so someone adds weekend work. The date holds, but fatigue rises, defects follow, and the team learns that deadlines are paid for with rest. Incentives work the same way. Reward closed tickets, and people split work into smaller tickets. The metric climbs while output stays flat. You can run the check in five minutes. Write the decision and its intended result in one sentence. Ask \"and then what?\" twice, naming who is affected each time. Ask who gains, who loses, and how each group will adapt. Then pick one early warning sign and set a date to check it. Save the full check for calls that are hard to reverse or that change incentives and roles. Stop at two or three steps, because beyond that you are guessing. More from Chase Arenella at chase arenella dot com.",
+    "captions": [
+      "Ask \"and then what?\" before deciding",
+      "Follow the chain two or three steps",
+      "Pressure makes teams skip the check",
+      "Incentives shape how people adapt",
+      "Write the chain down in five minutes",
+      "Set an early sign and a check date",
+      "Use it for hard-to-reverse calls"
+    ],
+    "file": "videos/second-order-thinking/chase-arenella-second-order-thinking.mp4",
+    "thumbnail": "videos/second-order-thinking/chase-arenella-second-order-thinking.jpg",
+    "scenes": [
+      {
+        "file": "assets/images/generated/chase-arenella-second-order-thinking-1.jpg",
+        "alt": "A quiet desk at dawn with an open notebook, a pencil, and a cooling cup of coffee beside a window with soft morning light. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-second-order-thinking-2.jpg",
+        "alt": "An empty office on a weekend evening, desk lamps glowing over stacked folders and scattered sticky notes with no readable writing. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-second-order-thinking-3.jpg",
+        "alt": "A whiteboard covered in blank arrows and connected circles in an empty meeting room, markers resting on the tray below. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-second-order-thinking-4.jpg",
+        "alt": "A wall calendar with one date circled in red beside a small potted plant on a tidy shelf in afternoon light. From a Chase Arenella field guide video."
+      }
+    ],
+    "durationSeconds": 66,
+    "uploadDate": "2026-12-07T20:40:35.358Z"
+  },
+  {
     "slug": "signal-vs-noise",
     "title": "Signal vs. Noise",
     "description": "Learn a simple test for telling signal from noise and why noise grabs attention by default. See where AI filtering helps, where it backfires, and how to keep your filter from becoming a blindfold.",
