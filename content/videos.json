@@ -258,6 +258,43 @@
     "uploadDate": "2026-11-25T04:52:59.369Z"
   },
   {
+    "slug": "how-to-run-a-weekly-review",
+    "title": "How to Run a Fifteen-Minute Weekly Review That Changes Decisions",
+    "description": "Learn a fixed fifteen-minute agenda that turns a weekly status update into a real decision meeting. See how to prepare the numbers, write predictions, and check that the review is working.",
+    "transcript": "A weekly review changes decisions when it follows a fixed fifteen-minute agenda and ends with one call. A status update tells people what happened. A review asks what the team will do differently next week. Most weekly meetings stop at the first step. Competitive teams work differently between rounds: one read of what happened, one adjustment. Before each meeting, name the decision the data could affect, and cut anything else. Then run the clock out loud. Spend three minutes reading the same three metrics. Spend three minutes naming the surprise, what differed from what you expected. Spend six minutes making one call: keep, change, or stop one thing. Use the last three minutes to write the owner and the date the result gets checked. Send the numbers a day ahead. Pick metrics the team can move within a week, and save slow ones for a monthly review. Write a prediction first, so the surprise has something to measure against. Each month, review the review. Look for a written decision weekly, last week's call checked first, and named owners. More from Chase Arenella at chase arenella dot com.",
+    "captions": [
+      "A review ends with one decision",
+      "Cut anything not tied to a decision",
+      "Read numbers, then name the surprise",
+      "Keep, change, or stop one thing",
+      "Assign an owner and a check date",
+      "Send numbers early, predict first",
+      "Review the review every month"
+    ],
+    "file": "videos/how-to-run-a-weekly-review/chase-arenella-how-to-run-a-weekly-review.mp4",
+    "thumbnail": "videos/how-to-run-a-weekly-review/chase-arenella-how-to-run-a-weekly-review.jpg",
+    "scenes": [
+      {
+        "file": "assets/images/generated/chase-arenella-how-to-run-a-weekly-review-1.jpg",
+        "alt": "An empty meeting room at dawn, chairs pushed neatly under a long wooden table, soft light falling through tall windows onto a blank whiteboard. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-how-to-run-a-weekly-review-2.jpg",
+        "alt": "A wall clock above a small conference table with three folded paper reports and a sand timer standing beside a closed laptop. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-how-to-run-a-weekly-review-3.jpg",
+        "alt": "A desk with an open blank notebook, a pen resting across the page, and a cooling cup of coffee beside a desk lamp. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-how-to-run-a-weekly-review-4.jpg",
+        "alt": "A calendar pinned to a corkboard in a quiet office corner, sticky notes without writing arranged in a neat column beside it. From a Chase Arenella field guide video."
+      }
+    ],
+    "durationSeconds": 68,
+    "uploadDate": "2026-12-15T03:21:41.296Z"
+  },
+  {
     "slug": "meta-awareness",
     "title": "Meta Awareness: Spotting When the Best Strategy Shifts",
     "description": "Learn what a meta is, why every field has one, and the early signs that the accepted best strategy is starting to shift. See how to build the habit of adapting early, including how leaders can hear from frontline teams.",

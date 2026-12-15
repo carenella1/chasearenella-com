@@ -1,0 +1,90 @@
+{
+  "slug": "how-to-run-a-weekly-review",
+  "type": "question",
+  "title": "How Do You Run a Fifteen-Minute Weekly Team Review That Actually Changes Decisions?",
+  "seoTitle": "Run a 15-Minute Weekly Team Review That Changes Decisions | Chase Arenella",
+  "description": "A fixed fifteen-minute agenda for a weekly team review: three numbers, one decision, one owner. Use it this week to turn updates into changes.",
+  "answer": "Use a fixed agenda: read the same few numbers, name what surprised you, choose one decision to keep, change, or stop, and assign an owner with a check date. If the meeting ends without a decision, it was a status update.",
+  "sections": [
+    {
+      "heading": "Build the review around one decision",
+      "paragraphs": [
+        "A status update tells people what happened. A <strong>review</strong> asks what the team will do differently next week. Most weekly meetings fail because they stop at the first step.",
+        "Competitive teams work this way between rounds: one read of what happened, one adjustment. Copy that. Before each meeting, name the one or two decisions the data could affect. Anything on the agenda that does not connect to a decision gets cut."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-how-to-run-a-weekly-review-1.jpg",
+        "alt": "A small conference table seen from directly above, cleared except for one folded blank index card and a single pen placed at its center, soft morning light. Illustration for \"Build the review around one decision\", from \"How Do You Run a Fifteen-Minute Weekly Team Review That Actually Changes Decisions?\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "Use a fixed fifteen-minute agenda",
+      "paragraphs": [
+        "Time boxes keep the meeting from drifting into a discussion of everything. Run the clock out loud. The agenda has four parts:"
+      ],
+      "list": {
+        "type": "ol",
+        "items": [
+          "<strong>Minutes 0-3: Read the numbers.</strong> Same three metrics every week. No narration of what people already read.",
+          "<strong>Minutes 3-6: Name the surprise.</strong> What differed from what the team expected?",
+          "<strong>Minutes 6-12: Make one call.</strong> Keep, change, or stop one thing. Only one.",
+          "<strong>Minutes 12-15: Assign and date it.</strong> Write the owner and the day the result gets checked."
+        ]
+      },
+      "image": {
+        "file": "assets/images/sections/chase-arenella-how-to-run-a-weekly-review-2.jpg",
+        "alt": "A round analog wall clock above a whiteboard divided into four empty colored sections, photographed at eye level in a quiet, tidy meeting room with pushed-in chairs. Illustration for \"Use a fixed fifteen-minute agenda\", from \"How Do You Run a Fifteen-Minute Weekly Team Review That Actually Changes Decisions?\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "Prepare so the room can decide",
+      "paragraphs": [
+        "Send the numbers at least a day ahead. The meeting is for interpretation and choice, not for reading a dashboard together. Pick metrics the team can move within a week. Slow metrics belong in a monthly review, because a weekly look at them only produces noise.",
+        "Write a prediction before the numbers arrive. A sentence like \"we expect response time to drop\" gives the surprise step something to measure against. Without a prediction, people explain away whatever they see."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-how-to-run-a-weekly-review-3.jpg",
+        "alt": "An evening desk with unlabeled bar charts printed on paper beside a closed laptop, a steaming mug of tea, and a sealed envelope glowing under a warm lamp. Illustration for \"Prepare so the room can decide\", from \"How Do You Run a Fifteen-Minute Weekly Team Review That Actually Changes Decisions?\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "Check that the review is working",
+      "paragraphs": [
+        "Review the review every month. A meeting that changes decisions leaves evidence behind. Look for these signs:"
+      ],
+      "list": {
+        "type": "ul",
+        "items": [
+          "Every week ends with a written decision or an explicit \"no change.\"",
+          "Last week's decision is checked before a new one is made.",
+          "Each action has a named person, not \"the team.\"",
+          "People disagree about what to do, not about what the numbers say."
+        ]
+      },
+      "image": {
+        "file": "assets/images/sections/chase-arenella-how-to-run-a-weekly-review-4.jpg",
+        "alt": "A close-up of a blank wall planner grid filled with small green check marks and one red circle, shot at a low angle under cool office lighting. Illustration for \"Check that the review is working\", from \"How Do You Run a Fifteen-Minute Weekly Team Review That Actually Changes Decisions?\", a field guide by Chase Arenella."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many metrics should a weekly review track?",
+      "a": "Three is enough for most teams. More than that and the meeting turns into reading, not deciding."
+    },
+    {
+      "q": "What if nothing needs to change this week?",
+      "a": "Record \"no change\" and the reason in one line. A deliberate no-change is a decision, and it keeps the habit intact."
+    }
+  ],
+  "related": [
+    "decision-loops",
+    "how-to-run-a-decision-log",
+    "feedback-latency"
+  ],
+  "further": {
+    "href": "https://carenella1.github.io/articles/10-the-feedback-latency-problem-why-weekly-beats.html",
+    "label": "The Feedback Latency Problem: Why Weekly Beats Quarterly (essay)"
+  },
+  "published": "2026-12-15"
+}
