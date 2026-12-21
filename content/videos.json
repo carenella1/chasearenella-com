@@ -73,6 +73,43 @@
     "uploadDate": "2026-11-25T05:05:56.254Z"
   },
   {
+    "slug": "callouts-team-communication",
+    "title": "Callouts: Short Messages That Drive Team Action",
+    "description": "Learn how callouts from competitive gaming help work teams share information fast and act on it. See the four parts of a callout and how to use them in meetings and incidents.",
+    "transcript": "A callout is a short, specific message that tells teammates what you see and what should happen next. It comes from team games, where the voice channel is crowded and time is short. Nobody has time for a paragraph, and everyone needs the same picture. Work teams face the same problem, because key information sits in one head. A callout moves it into the group fast enough to use. A good callout has four parts: what you see, where it is, how much, and what next. Checkout errors are up, payment service, about one in five requests, I'm rolling back, need someone on customer comms. In meetings, swap vague updates for callouts. Use them to redirect, too: scope check, we've left the agenda. Keep one callout per turn, and have the listener echo it back. In incidents, name one person to make the calls, and have everyone else report in callouts. Keep theories and blame for the review afterward. If the channel floods, the lead says hold callouts, one at a time. More from Chase Arenella at chase arenella dot com.",
+    "captions": [
+      "Say what you see and what happens next",
+      "Born in crowded game voice channels",
+      "Four parts: what, where, how much, next",
+      "Swap vague updates for callouts",
+      "One callout per turn, then echo it back",
+      "Incidents: one lead makes the calls",
+      "Channel flooding? Hold, one at a time"
+    ],
+    "file": "videos/callouts-team-communication/chase-arenella-callouts-team-communication.mp4",
+    "thumbnail": "videos/callouts-team-communication/chase-arenella-callouts-team-communication.jpg",
+    "scenes": [
+      {
+        "file": "assets/images/generated/chase-arenella-callouts-team-communication-1.jpg",
+        "alt": "A quiet desk with a game controller and headset beside the soft blue glow of a monitor in a dim room at night. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-callouts-team-communication-2.jpg",
+        "alt": "An empty meeting room at dawn with chairs pushed around a long table, a whiteboard wiped clean, and pale light through blinds. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-callouts-team-communication-3.jpg",
+        "alt": "A server room aisle with rows of blinking status lights and cables neatly bundled under cool fluorescent lighting. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-callouts-team-communication-4.jpg",
+        "alt": "A desk with an open notebook, a pen resting on blank pages, and a cooling cup of coffee beside a closed laptop. From a Chase Arenella field guide video."
+      }
+    ],
+    "durationSeconds": 63,
+    "uploadDate": "2026-12-21T16:45:47.750Z"
+  },
+  {
     "slug": "constraints-as-strategy",
     "title": "Constraints as Strategy",
     "description": "Learn why deliberately limiting priorities, scope, and time leads to clearer decisions and faster execution. See practical constraints to try, how they direct creativity, and when to loosen them.",

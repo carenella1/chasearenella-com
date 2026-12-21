@@ -6,7 +6,7 @@
   { "id": "wip-limits", "type": "concept", "angle": "Work-in-progress limits: what they are, why they speed teams up, and how to set the first one", "used": "2026-11-30T20:00:37.419Z" },
   { "id": "second-order-thinking", "type": "concept", "angle": "Second-order thinking: asking and then what? before making a decision, with team-level examples", "used": "2026-12-07T20:35:44.657Z" },
   { "id": "how-to-run-a-weekly-review", "type": "question", "angle": "How do you run a fifteen-minute weekly team review that actually changes decisions?", "used": "2026-12-15T03:19:00.382Z" },
-  { "id": "callouts-team-communication", "type": "concept", "angle": "Callouts: the competitive-gaming habit of short, specific, actionable communication, applied to meetings and incidents" },
+  { "id": "callouts-team-communication", "type": "concept", "angle": "Callouts: the competitive-gaming habit of short, specific, actionable communication, applied to meetings and incidents", "used": "2026-12-21T16:42:26.083Z" },
   { "id": "bottlenecks-theory-of-constraints", "type": "concept", "angle": "Bottlenecks: why improving anything other than the constraint does little, explained for team leads" },
   { "id": "verify-ai-output", "type": "question", "angle": "How do you decide which AI outputs to trust and which to verify?" },
   { "id": "role-clarity-in-teams", "type": "concept", "angle": "Role clarity: why teams freeze under pressure when nobody knows who makes the final call, and how to fix it before it matters" },
