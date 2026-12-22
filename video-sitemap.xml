@@ -35,6 +35,23 @@
     <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-blameless-retrospectives-4.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://chasearenella.com/videos/callouts-team-communication/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://chasearenella.com/videos/callouts-team-communication/chase-arenella-callouts-team-communication.jpg</video:thumbnail_loc>
+      <video:title>Callouts: Short Messages That Drive Team Action | Chase Arenella</video:title>
+      <video:description>Learn how callouts from competitive gaming help work teams share information fast and act on it. See the four parts of a callout and how to use them in meetings and incidents.</video:description>
+      <video:content_loc>https://chasearenella.com/videos/callouts-team-communication/chase-arenella-callouts-team-communication.mp4</video:content_loc>
+      <video:duration>63</video:duration>
+      <video:publication_date>2026-12-21T16:45:47.750Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://chasearenella.com/about/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-callouts-team-communication-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-callouts-team-communication-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-callouts-team-communication-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-callouts-team-communication-4.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://chasearenella.com/videos/constraints-as-strategy/</loc>
     <video:video>
       <video:thumbnail_loc>https://chasearenella.com/videos/constraints-as-strategy/chase-arenella-constraints-as-strategy.jpg</video:thumbnail_loc>
