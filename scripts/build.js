@@ -247,6 +247,25 @@ function guideList(pages) {
     .join("\n")}\n</ul>`;
 }
 
+// The newest videos as thumbnails, so the home page (the page most likely to
+// rank for the name) carries images and links straight to the watch pages.
+function homeVideos() {
+  const newest = videos.slice().sort((a, b) => b.uploadDate.localeCompare(a.uploadDate)).slice(0, 4);
+  if (!newest.length) return "";
+  return `<section>
+<h2>Videos by ${esc(site.name)}</h2>
+<ul class="video-grid">
+${newest
+  .map(
+    (v) => `  <li><a href="/videos/${v.slug}/"><img src="/${v.thumbnail}" alt="${esc(v.title)}: a video by ${esc(site.name)}" width="1280" height="720" loading="lazy"><span>${esc(v.title)}</span></a></li>`
+  )
+  .join("\n")}
+</ul>
+<p class="further"><a href="/videos/">All videos</a></p>
+</section>
+`;
+}
+
 function renderHome(pages) {
   const byTitle = (a, b) => a.title.localeCompare(b.title);
   const recent = pages
@@ -265,7 +284,7 @@ function renderHome(pages) {
 <h2>Recently added</h2>
 ${guideList(recent)}
 </section>
-<section id="guides">
+${homeVideos()}<section id="guides">
 <h2>Concepts</h2>
 ${guideList(concepts)}
 </section>
@@ -302,12 +321,16 @@ ${guideList(questions)}
 
 function renderAbout() {
   const body = `<article class="guide">
-<h1>About this field guide</h1>
+<h1>About Chase Arenella and this field guide</h1>
 <p class="lede">${esc(site.personDescription)}</p>
 <section>
 <h2>What this site is</h2>
 <p>This is a reference shelf. Every page covers one concept or answers one question, in plain language, with enough depth to use it the same day. New guides are added every week.</p>
 <p>The guides lean on three sources: agile delivery, where teams learn by shipping in short cycles; systems thinking, which looks at how structure drives behavior; and competitive gaming, which turns decision-making under pressure into something you can practice and review.</p>
+</section>
+<section>
+<h2>Who is Chase Arenella?</h2>
+<p>Chase Arenella is the author of this field guide and of the longer essays on the main site. Both cover AI-augmented leadership, systems thinking, and decision-making under pressure. Most guides also have a short narrated <a href="/videos/">video version</a>.</p>
 </section>
 <section>
 <h2>How it differs from the essays</h2>
@@ -330,7 +353,7 @@ ${site.elsewhere.map((e) => `  <li><a href="${e.href}" rel="noopener">${esc(e.la
       ["About", url],
     ]),
   ];
-  return layout({ title: `About | ${site.name}`, description: site.personDescription, canonical: url, schema, body, image: HOME_IMAGE });
+  return layout({ title: `About ${site.name} | Field Guide`, description: site.personDescription, canonical: url, schema, body, image: HOME_IMAGE });
 }
 
 function watchUrl(v) {
@@ -347,7 +370,7 @@ function videoNode(v) {
   return {
     "@type": "VideoObject",
     "@id": `${watchUrl(v)}#video`,
-    name: `${v.title} | ${site.name}`,
+    name: `${site.name}: ${v.title}`,
     description: v.description,
     thumbnailUrl: [`${site.url}/${v.thumbnail}`],
     uploadDate: v.uploadDate,
@@ -402,7 +425,7 @@ ${v.scenes.map((s) => `<img src="/${s.file}" alt="${esc(s.alt)}" width="1536" he
     ]),
   ];
   return layout({
-    title: `${v.title} (Video) | ${site.name}`,
+    title: `${site.name}: ${v.title} (Video)`,
     description: v.description,
     canonical: url,
     schema,
@@ -466,7 +489,7 @@ function renderVideoSitemap() {
     <loc>${watchUrl(v)}</loc>
     <video:video>
       <video:thumbnail_loc>${site.url}/${v.thumbnail}</video:thumbnail_loc>
-      <video:title>${xml(`${v.title} | ${site.name}`)}</video:title>
+      <video:title>${xml(`${site.name}: ${v.title}`)}</video:title>
       <video:description>${xml(v.description)}</video:description>
       <video:content_loc>${site.url}/${v.file}</video:content_loc>
       <video:duration>${Math.round(v.durationSeconds)}</video:duration>

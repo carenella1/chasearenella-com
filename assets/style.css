@@ -92,3 +92,8 @@ h2 { font-size: 25px; margin: 40px 0 10px; }
 .video-list .t { display: block; font-weight: 600; font-size: 19px; }
 .video-list span { display: block; color: var(--muted); font-size: 16px; margin-top: 2px; }
 @media (max-width: 560px) { .scenes { grid-template-columns: 1fr; } }
+
+.video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; list-style: none; padding: 0; margin: 16px 0 0; }
+.video-grid a { text-decoration: none; font-weight: 600; font-size: 16px; line-height: 1.35; }
+.video-grid img { display: block; width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; }
+@media (max-width: 560px) { .video-grid { grid-template-columns: 1fr; } }
