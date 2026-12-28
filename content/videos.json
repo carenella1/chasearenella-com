@@ -73,6 +73,43 @@
     "uploadDate": "2026-11-25T05:05:56.254Z"
   },
   {
+    "slug": "bottlenecks-theory-of-constraints",
+    "title": "Bottlenecks: The One Step That Limits Your Team",
+    "description": "Learn what a bottleneck is and why speeding up any other step leaves team output flat. See how to find the constraint in your workflow and what to do once you have found it.",
+    "transcript": "A bottleneck is the one step that limits how much your whole team can finish, and only improving it raises output. Work moves through steps, and the one with the least capacity sets the pace. Picture four developers and one person who approves releases. The developers can double their speed, and releases per week will not change. Only the approval pile grows. Faster work upstream just lengthens the queue and hides quality problems. Faster work downstream changes nothing, because that step is starved for input. Measure finished work, not effort in the middle. To find your bottleneck, follow the work, not the org chart. Walk a few recent items from start to finish and note where they sat idle. Look for a growing queue, idle steps after it, and one name repeated in blocked notes. Once you find it, protect it from interruptions and hand it only ready work. Then add capacity by sharing the skill, simplifying the step, or letting AI handle drafts. Fix one, and the constraint moves. Finding the next one is the ongoing job. More from Chase Arenella at chase arenella dot com.",
+    "captions": [
+      "The slowest step sets the team's pace",
+      "Faster developers just grow the queue",
+      "Measure finished work, not effort",
+      "Follow the work, not the org chart",
+      "Protect the constraint first",
+      "Then add capacity at that step",
+      "Fix one, then find the next"
+    ],
+    "file": "videos/bottlenecks-theory-of-constraints/chase-arenella-bottlenecks-theory-of-constraints.mp4",
+    "thumbnail": "videos/bottlenecks-theory-of-constraints/chase-arenella-bottlenecks-theory-of-constraints.jpg",
+    "scenes": [
+      {
+        "file": "assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-1.jpg",
+        "alt": "A narrow mountain road at dusk where several lanes merge into one, with a long line of parked delivery carts waiting at the single gate. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-2.jpg",
+        "alt": "An office corner with a tall stack of unopened folders piled on one desk while nearby desks sit empty and tidy. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-3.jpg",
+        "alt": "A long empty hallway lined with closed doors, morning light falling across the floor from a single window at the far end. From a Chase Arenella field guide video."
+      },
+      {
+        "file": "assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-4.jpg",
+        "alt": "A quiet workshop bench with neatly arranged tools, a single lamp glowing, and an open notebook beside a cooling mug of tea. From a Chase Arenella field guide video."
+      }
+    ],
+    "durationSeconds": 67,
+    "uploadDate": "2026-12-28T17:37:05.668Z"
+  },
+  {
     "slug": "callouts-team-communication",
     "title": "Callouts: Short Messages That Drive Team Action",
     "description": "Learn how callouts from competitive gaming help work teams share information fast and act on it. See the four parts of a callout and how to use them in meetings and incidents.",
