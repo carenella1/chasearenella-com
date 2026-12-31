@@ -35,6 +35,23 @@
     <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-blameless-retrospectives-4.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://chasearenella.com/videos/bottlenecks-theory-of-constraints/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://chasearenella.com/videos/bottlenecks-theory-of-constraints/chase-arenella-bottlenecks-theory-of-constraints.jpg</video:thumbnail_loc>
+      <video:title>Chase Arenella: Bottlenecks: The One Step That Limits Your Team</video:title>
+      <video:description>Learn what a bottleneck is and why speeding up any other step leaves team output flat. See how to find the constraint in your workflow and what to do once you have found it.</video:description>
+      <video:content_loc>https://chasearenella.com/videos/bottlenecks-theory-of-constraints/chase-arenella-bottlenecks-theory-of-constraints.mp4</video:content_loc>
+      <video:duration>67</video:duration>
+      <video:publication_date>2026-12-28T17:37:05.668Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://chasearenella.com/about/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://chasearenella.com/assets/images/generated/chase-arenella-bottlenecks-theory-of-constraints-4.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://chasearenella.com/videos/callouts-team-communication/</loc>
     <video:video>
       <video:thumbnail_loc>https://chasearenella.com/videos/callouts-team-communication/chase-arenella-callouts-team-communication.jpg</video:thumbnail_loc>

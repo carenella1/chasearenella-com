@@ -1,0 +1,82 @@
+{
+  "slug": "bottlenecks-theory-of-constraints",
+  "type": "concept",
+  "title": "Bottlenecks",
+  "seoTitle": "Bottlenecks: Why Fixing the Constraint Matters Most | Chase Arenella",
+  "description": "A bottleneck is the one step that limits your team's output. Why improving anything else does little, and how team leads can find and fix the constraint.",
+  "answer": "A bottleneck is the single step in a workflow that limits how much the whole team can finish. Speeding up any other step does not raise output. Only improving the bottleneck does.",
+  "sections": [
+    {
+      "heading": "What a bottleneck looks like",
+      "paragraphs": [
+        "Every team's work moves through steps: design, build, review, test, release. One of those steps has the least capacity. That step sets the pace for everything else. Work arrives faster than it leaves, and a queue forms in front of it.",
+        "Picture four developers and one person who approves releases. The developers can double their speed and releases per week will not change. The only thing that grows is the pile waiting for approval."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-bottlenecks-theory-of-constraints-1.jpg",
+        "alt": "Overhead view of four tidy, empty desks arranged in a row, all facing one cramped desk buried under towering stacks of manila folders and an overflowing inbox tray. Illustration for \"What a bottleneck looks like\", from \"Bottlenecks\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "Why improving other steps does little",
+      "paragraphs": [
+        "A system produces no more than its slowest step. Faster work upstream just lengthens the queue, which adds waiting time and hides quality problems. Faster work downstream changes nothing, because that step is already starved for input.",
+        "This is why a busy team can still ship slowly. Local gains look good in each person's report while team output stays flat. Measure <strong>finished work at the end of the line</strong>, not effort in the middle."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-bottlenecks-theory-of-constraints-2.jpg",
+        "alt": "Aerial view of a wide highway where traffic backs up for miles before a single open toll booth, while the lanes beyond it stretch out nearly empty. Illustration for \"Why improving other steps does little\", from \"Bottlenecks\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "How to find your bottleneck",
+      "paragraphs": [
+        "Follow the work, not the org chart. The constraint is usually where work waits, not where people look busiest. Walk a few recent items from start to finish and note where they sat idle. Then check for these signs:"
+      ],
+      "list": {
+        "type": "ul",
+        "items": [
+          "A growing queue of work waiting in front of one step.",
+          "Steps after it that sit idle, waiting for input.",
+          "One person or team named again and again in \"blocked on\" notes.",
+          "Expedite requests and overtime concentrated at a single point."
+        ]
+      },
+      "image": {
+        "file": "assets/images/sections/chase-arenella-bottlenecks-theory-of-constraints-3.jpg",
+        "alt": "Close-up of a whiteboard with blank sticky notes in columns, one column crammed and overlapping in a thick cluster while the columns to its right sit almost bare. Illustration for \"How to find your bottleneck\", from \"Bottlenecks\", a field guide by Chase Arenella."
+      }
+    },
+    {
+      "heading": "What to do once you find it",
+      "paragraphs": [
+        "Work in this order. First, <strong>protect the constraint</strong>: remove interruptions, hand it only work that is ready, and take low-value tasks off its plate. Second, add capacity by sharing the skill, simplifying the step, or letting AI handle drafts and pre-checks. Do not spend money or effort on other steps yet.",
+        "Then check again. When you fix one bottleneck, the constraint moves somewhere else. Finding the new one is the ongoing job. Meanwhile, stop feeding the constraint more than it can handle, because extra work in the queue only slows everything down."
+      ],
+      "image": {
+        "file": "assets/images/sections/chase-arenella-bottlenecks-theory-of-constraints-4.jpg",
+        "alt": "A clean workshop bench with one well-maintained machine, a small orderly tray of prepared parts beside it, and a closed door shutting out the cluttered hallway. Illustration for \"What to do once you find it\", from \"Bottlenecks\", a field guide by Chase Arenella."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a bottleneck in project management?",
+      "a": "It is the step with the lowest capacity in a workflow, which caps the output of the whole process. Work piles up in front of it, and the steps after it wait."
+    },
+    {
+      "q": "Does fixing a bottleneck create a new one?",
+      "a": "Yes. Once one step speeds up, another becomes the slowest. That is normal, and it tells you where to look next."
+    }
+  ],
+  "related": [
+    "wip-limits",
+    "what-is-systems-thinking-for-teams",
+    "feedback-latency"
+  ],
+  "further": {
+    "href": "https://carenella1.github.io/articles/06-systems-thinking-modern-leadership.html",
+    "label": "Why Systems Thinking Wins (essay)"
+  },
+  "published": "2026-12-28"
+}
